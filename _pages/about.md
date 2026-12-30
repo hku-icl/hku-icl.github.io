@@ -637,7 +637,7 @@ My recent research endeavors focus on: 1) exploring deep learning techniques to 
       <p style="margin: 0; line-height: 1.5;">
         <strong style="color: #24292e;">Y. Shao, Z. Wang, K. Huang</strong>. 
         <span style="color: #24292e; font-weight: 500;">Computing with the wireless channel</span>. 
-        <span style="color: #0366d6; font-weight: 500;"> </span>, 
+        <span style="color: #0366d6; font-weight: 500;">arXiv </span>, 
         <strong style="color: #586069;">2027</strong>.
       </p>
     </div>
